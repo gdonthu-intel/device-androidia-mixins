@@ -1,6 +1,6 @@
 #
 # Automatically generated file; DO NOT EDIT.
-# Linux/x86_64 6.12.47 Kernel Configuration
+# Linux/x86_64 6.12.52 Kernel Configuration
 #
 CONFIG_CC_VERSION_TEXT="Android (12701618, +pgo, +bolt, +lto, +mlgo, based on r536225) clang version 19.0.1 (https://android.googlesource.com/toolchain/llvm-project b3a530ec6537146650e42be89f1089e9a3588460)"
 CONFIG_GCC_VERSION=0
@@ -8260,6 +8260,7 @@ CONFIG_RUNTIME_TESTING_MENU=y
 # CONFIG_TEST_OBJPOOL is not set
 CONFIG_ARCH_USE_MEMTEST=y
 # CONFIG_MEMTEST is not set
+# CONFIG_GKI_HIDDEN_MTK_CONFIGS is not set
 # end of Kernel Testing and Coverage
 
 #
