@@ -1756,7 +1756,7 @@ CONFIG_HOTPLUG_PCI_ACPI=y
 #
 # PCI controller drivers
 #
-CONFIG_VMD=m
+CONFIG_VMD=y
 
 #
 # Cadence-based PCIe controllers
